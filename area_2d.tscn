@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://tc8fvxwyg6wr"]
+
+[ext_resource type="Texture2D" uid="uid://d04cv1itg5kjl" path="res://Sprites/flag.webp" id="1_gf172"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dl81w"]
+size = Vector2(494, 706)
+
+[node name="Bandera" type="Area2D"]
+scale = Vector2(0.07999945, 0.08000009)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_gf172")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, 9)
+scale = Vector2(1.0048149, 1.0000294)
+shape = SubResource("RectangleShape2D_dl81w")

@@ -1,0 +1,9 @@
+# Archivos específicos de Godot
+.godot/
+.import/
+export_presets.cfg
+
+# Archivos de sistema y temporales
+*.tmp
+*.log
+.DS_Store
